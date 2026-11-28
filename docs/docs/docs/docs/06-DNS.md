@@ -57,8 +57,11 @@ Inside the zone, I could already see DNS records that Windows and Active Directo
 One of these was an **A (Host)** record for `server01`, which mapped the server's hostname to its IP address.
 
 This helped demonstrate how closely Active Directory and DNS work together.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/a682511a-b6b1-4152-8ccf-70ce59829f6f" />
+
+
+
 
 ## 2. Creating an A Record
 
@@ -96,8 +99,10 @@ router → 192.168.1.1
 ```
 
 This gave my network gateway a DNS hostname within the domain.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/3f08273b-9430-42a1-a09b-292ecf17cbe2" />
+
+
 
 ## 3. Testing the A Record
 
@@ -122,8 +127,9 @@ and then to:
 ```
 
 The successful replies confirmed that the A record was functioning correctly.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/894404f2-7c89-43f8-901a-e4ca88be9ae3" />
+
 
 ## 4. Creating a CNAME Record
 
@@ -161,8 +167,11 @@ router.corp.danieltraining.com
 ```
 
 This meant `gateway` could be used as another name for the `router` host without creating another A record.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/26c26126-3a7c-4c87-b1af-03b95c1b792e" />
+
+
+
 
 ## 5. Why the CNAME Was Useful
 
@@ -207,8 +216,11 @@ For my lab network, I created a reverse lookup zone for:
 ```
 
 This allowed DNS to associate IP addresses on my local network with their corresponding hostnames.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/bcb358de-8e06-49d5-81ad-9433907c2823" />
+
+
+
 
 ## 7. Configuring the Reverse Lookup Zone
 
@@ -232,8 +244,10 @@ Subnet Mask: 255.255.255.0
 ```
 
 The purpose of this zone was to support PTR records for reverse name resolution.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/9bd51335-0b13-4374-8b60-17351a6295c1" />
+
+
 
 ## 8. PTR Resolution
 
@@ -262,8 +276,9 @@ I could also ask:
 ```text
 What hostname belongs to this IP address?
 ```
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/805b06d7-9518-4995-9a1a-eae080d44329" />
+
 
 ## 9. Testing Reverse DNS
 
@@ -280,8 +295,9 @@ router.corp.danieltraining.com
 ```
 
 This confirmed that the IP address could be resolved back to the hostname through the reverse lookup configuration.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/4152b9c4-558c-435c-a3ec-320fc88fcf26" />
+
 
 ## 10. DNS Records Created
 
@@ -295,8 +311,11 @@ The main DNS records configured during this section were:
 | PTR | `192.168.1.1` | `router.corp.danieltraining.com` |
 
 The `server01` A record was automatically present as part of the Active Directory/DNS configuration, while `router` and `gateway` were manually created during this exercise.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/6ee5a41d-53fc-4d31-8f5a-fcf9216c2dbb" />
+
+
+
 
 ## 11. DNS Verification
 
@@ -345,8 +364,11 @@ The hostname resolved to:
 ```
 
 This was particularly important because server02 needed to locate `server01` before joining the Active Directory domain.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/ea081e43-5948-496f-90f1-ce813ffb6245" />
+
+
+
 
 ## 12. DNS and Active Directory
 
@@ -378,8 +400,9 @@ Using public DNS servers such as:
 ```
 
 would not provide the internal Active Directory DNS records required to locate the Domain Controller.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/25e237ec-21e1-416a-af45-d353dc3c4cbb" />
+
 
 ## 13. Troubleshooting Lesson
 
