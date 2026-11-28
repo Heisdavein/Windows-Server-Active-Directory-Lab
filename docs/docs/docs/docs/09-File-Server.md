@@ -105,8 +105,11 @@ Before creating any shared folders, I first confirmed that the **File Server** r
 At this point, `server01` was ready to provide file-sharing services.
 
 > **Note:** Windows Server allows the same server to perform multiple roles. In this lab, `server01` already provided Active Directory and DNS services, and I later added file-server functionality.
-
 ---
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/bf1474d1-25ca-409a-974e-020344506da3" />
+
+
+
 
 # Step 2: Creating the Shared Folder
 
@@ -130,8 +133,11 @@ Z:\Projects
 ```
 
 This folder would serve as the central shared location that users on other domain-joined computers could access through the network.
-
 ---
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/030a9272-6798-48a7-aacc-476746d80101" />
+
+
+
 
 # Step 3: Sharing the Folder Using Server Manager
 
@@ -237,7 +243,7 @@ The share appeared with the following configuration:
 | Status | Online |
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/2caab20d-06d8-45aa-b1a2-08bb3a65fae8" />
-> **Description:** Server Manager showing the `Projects` SMB share, its `Z:\Projects` folder path, SMB protocol, Not Clustered availability type, and Online status.
+ Server Manager showing the `Projects` SMB share, its `Z:\Projects` folder path, SMB protocol, Not Clustered availability type, and Online status.
 
 ---
 
@@ -316,11 +322,11 @@ The shared folder then appeared in File Explorer on `server02` as the `Z:` drive
 Even though it looked like a locally attached disk, the data was actually stored on `server01`.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/9df01bb5-36f8-4ff4-9666-23c8898846c7" />
-> **Description:** The Map Network Drive dialog showing drive `Z:`, folder `\\server01\Projects`, and Reconnect at sign-in enabled.
+The Map Network Drive dialog showing drive `Z:`, folder `\\server01\Projects`, and Reconnect at sign-in enabled.
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/e706c695-bda6-4b57-b95e-ba084e186f61" />
 
-> **Description:** File Explorer on `server02` showing the shared `Projects` folder as the `Z:` network drive.
+ File Explorer on `server02` showing the shared `Projects` folder as the `Z:` network drive.
 
 ---
 
