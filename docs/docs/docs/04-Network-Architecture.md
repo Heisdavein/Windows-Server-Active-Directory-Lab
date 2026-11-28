@@ -1,4 +1,4 @@
-# Network Architecture
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/4817e1c1-67b8-4637-8325-2e5eeeb705c7" /># Network Architecture
 
 ## Table of Contents
 
@@ -142,6 +142,8 @@ Its main responsibilities include:
 The server was given the static address `192.168.1.222`.
 
 I chose a static address because other systems need to consistently locate the Domain Controller and DNS server.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/49305346-6e82-4300-8cad-732f3291e3e8" />
+
 
 ---
 
@@ -177,6 +179,10 @@ corp.danieltraining.com
 After restarting the server, I verified the new computer object in Active Directory Users and Computers and moved it into the `Servers` OU.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/1862398f-c3bd-4422-b461-f7f893cedeb3" />
+
+
+
 
 # VMware Network Configuration
 
@@ -248,8 +254,9 @@ nslookup 192.168.1.1
 ```
 
 These tests confirmed that both forward and reverse name resolution were functioning correctly.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/1700df74-547e-4544-923b-f8421aa5211c" />
+
 
 # DHCP Architecture
 
@@ -282,6 +289,8 @@ ipconfig /all
 The client received an address within the configured `192.168.1.5 – 192.168.1.99` range, received `192.168.1.1` as its default gateway, and used server01 (`192.168.1.222`) for DNS.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0f1c4bd4-94b3-4b40-b028-e8ac1f79c296" />
+
 
 # Active Directory Domain
 
@@ -374,6 +383,8 @@ ping server01.corp.danieltraining.com
 ```
 
 The hostname successfully resolved to server01.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/bf85dd67-9f15-4016-a6e4-3fb1c786f959" />
+
 
 ---
 
@@ -392,6 +403,8 @@ router.corp.danieltraining.com
 ```
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/e6d8b558-9e04-4ad0-91d0-ebed94adf782" />
+
 
 ## DHCP
 
