@@ -147,8 +147,11 @@ For my lab, I left these default settings unchanged.
 However, I also recognised that production environments would typically use stronger security requirements. For example, an organisation might increase the minimum password length to at least 12 characters and apply stricter authentication controls.
 
 The important lesson for me was that the **Default Domain Policy already provides a security baseline**, but administrators should review those settings against the organisation's actual security requirements.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/191e4aff-254b-4ce9-afc6-712e5bc9408f" />
+
+
+
 
 # Step 2 Creating a Custom Group Policy Object
 
@@ -243,8 +246,10 @@ Once the policy has been applied, those users are prevented from accessing:
 This demonstrated an important advantage of Group Policy.
 
 Rather than configuring the restriction separately on every computer, I configured it once and linked it to the appropriate Active Directory OU.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/4bb453b6-e8eb-4d4d-9ae7-806aa50b1a54" />
+
+
 
 # Step 3 Forcing an Immediate Group Policy Update
 
@@ -263,8 +268,9 @@ This command forces Windows to immediately retrieve and apply the latest Group P
 It is especially useful when troubleshooting because it allows an administrator to test policy changes without waiting for the normal refresh process.
 
 After running the command, I could test whether the new restriction had been applied to the user.
-
 ---
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/248b8417-0b1c-4073-a9d4-33d142762e63" />
+
 
 # Step 4 Checking the FSMO Roles
 
@@ -359,6 +365,8 @@ Confirmed that all five FSMO roles were held by:
 ```text
 server01
 ```
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/7e5e2a04-df94-4564-9878-dc6ea8b77c26" />
+
 
 ---
 
