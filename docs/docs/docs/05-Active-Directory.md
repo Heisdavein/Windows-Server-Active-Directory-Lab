@@ -43,6 +43,8 @@ This changed the server from a standalone Windows Server into the central identi
 From this point forward, users, computers, groups, and policies could be managed centrally instead of configuring every machine independently.
 
 The Domain Controller also became an important dependency for the rest of the environment because other services and domain-joined computers needed to locate it through DNS.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/ca745ebc-74ab-4573-b068-5b6de8bbde37" />
+
 
 ---
 
@@ -65,6 +67,8 @@ corp.danieltraining.com
 Windows had already created several default containers. Instead of modifying those default containers, I created my own organisational structure.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/6864a13b-2cb0-47bb-80dd-4c24cb3a5bb2" />
+
 
 ## 3. Creating the Organisational Unit Structure
 
@@ -121,6 +125,8 @@ Servers
 ```
 
 This OU would be used to organise Windows Server computer accounts that joined the domain.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/70cccc79-3857-4680-8953-e51f5718c3e9" />
+
 
 The structure was simple, but it gave me a logical way to separate users, groups, and servers.
 
@@ -172,6 +178,9 @@ This meant the temporary password was not intended to become the user's permanen
 In a real organisation, administrators may create accounts using temporary credentials. Requiring the user to change the password during their first sign-in means the administrator does not need to know or retain the user's permanent password.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/31f89af6-ef91-4310-8e53-64ae44f8f7c1" />
+
+
 
 ## 5. Adding Additional User Information
 
@@ -215,6 +224,7 @@ I also reviewed the **Member Of** tab.
 At this stage, James was not yet a member of any of my custom security groups because those groups had not been created.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/61450f6d-4a24-4521-b3fb-972080f47e87" />
 
 ## 6. Creating Security Groups
 
@@ -253,8 +263,9 @@ Both groups were created with:
 Group Scope: Global
 Group Type: Security
 ```
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/940a8591-2c40-4b88-8d9c-1e6fe0338156" />
+
 
 ## 7. Adding Users to Security Groups
 
@@ -323,6 +334,8 @@ At the end of this exercise, the custom group memberships were:
 This gave the lab a much more realistic identity structure and created the foundation for later permission management and Group Policy configuration.
 
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/a69e052a-64ab-4752-8f72-69df83c4509f" />
+
 
 ## 8. Joining Server02 to the Active Directory Domain
 
@@ -345,8 +358,11 @@ Preferred DNS: 192.168.1.222
 ```
 
 The preferred DNS server pointed to `server01`, which was the Domain Controller and DNS server.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/c4179573-707e-45aa-8549-352ca25e6cb4" />
+
+
+
 
 ## 9. Testing DNS Before the Domain Join
 
@@ -367,8 +383,9 @@ This confirmed that:
 - Network connectivity between the two servers was working.
 
 This was an important check before attempting the domain join.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/727fb3d5-eba1-4330-a923-c6e8aed6cf3b" />
+
 
 ## 10. Joining Server02 to the Domain
 
@@ -410,8 +427,9 @@ Welcome to the corp.danieltraining.com domain.
 ```
 
 I acknowledged the message and restarted server02.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/5cd2a5b7-0f9a-402f-a3d0-9a4191138630" />
+
 
 ## 11. Verifying Server02 in Active Directory
 
@@ -441,8 +459,9 @@ Daniel Training
 ```
 
 This gave me a dedicated location for server computer objects.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/e4c1550d-28c1-443f-bd8f-e409df19b818" />
+
 
 ## 12. Logging Into Server02 with Domain Credentials
 
@@ -481,8 +500,9 @@ server01
 server02
 └── Domain-joined Windows Server
 ```
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/a847327b-dac2-4709-934e-2773b5c06153" />
+
 
 ## 13. Checking the FSMO Roles
 
@@ -513,8 +533,11 @@ The five roles are:
 The important result from my lab was that `server01` held all five roles.
 
 In a larger Active Directory environment with multiple Domain Controllers, FSMO roles can be distributed across Domain Controllers for operational and resilience considerations.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/c52fb5e6-20dc-4cd7-9264-34829834d673" />
+
+
+
 
 ## 14. Active Directory Validation
 
