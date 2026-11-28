@@ -368,29 +368,6 @@ server01
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/7e5e2a04-df94-4564-9878-dc6ea8b77c26" />
 
 
----
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7ed231d7-1a2a-41aa-bb8d-f0b74e5dbff8" />
-Group Policy Management console showing the corp.danieltraining.com domain and the existing Default Domain Policy.
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/ec1886c4-6ad6-463f-a730-87847ed99769" />
-Default Domain Policy displaying the existing password and account security settings.
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/357bba71-21bc-460b-a860-d8f626ac799c" />
-Group Policy Management showing the Disable Control Panel – End Users GPO linked to the End Users Organizational Unit (OU).
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/6e29aab5-fdeb-4daf-b2e9-9767a371b807" />
-Group Policy Management Editor showing Prohibit access to Control Panel and PC Settings configured as Enabled.
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/7c440bd2-8f71-4797-8b59-5bd54d873eaf" />
-Command Prompt showing the gpupdate /force command being executed on a domain-joined client computer.
-
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/f8552c9c-ec28-432a-b6b8-45f16c6ea8ef" />
-Command Prompt displaying the output of netdom query fsmo, confirming all five FSMO roles are assigned to server01.
-
-
-
-
 
 ---
 
