@@ -63,7 +63,7 @@ On the **Security at a glance** page, I checked the **Virus & threat protection*
 
 It displayed a green tick, confirming that Microsoft Defender Antivirus was active and protecting the server.
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c68362bf-4839-47ec-afba-5f4c6417b2ab" />
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/c7c07d4c-c41f-422d-98b3-fd525372fbb3" />
  Windows Security showing the Virus & threat protection area as healthy with a green tick.
 
 If Defender had displayed a warning or indicated that protection was turned off, I would have opened the section and enabled it before continuing.
