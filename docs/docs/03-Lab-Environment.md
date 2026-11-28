@@ -109,6 +109,7 @@ The networking configuration allows the server to provide services such as:
 - Remote Administration
 
 Detailed IP addressing and network architecture are covered in the next documentation section.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/f6bfb68d-fe41-4322-84f4-39707004e14a" />
 
 ---
 
