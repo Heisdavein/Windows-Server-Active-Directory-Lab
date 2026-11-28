@@ -524,7 +524,7 @@ corp\administrator
 ```
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d9f03197-b23b-469a-ae53-52be266134f2" />
-> **Description:** Command Prompt showing `whoami` and `icacls \\server01\Projects\Air Staff Only`, including the Air Staff Modify permission entry.
+Command Prompt showing `whoami` and `icacls \\server01\Projects\Air Staff Only`, including the Air Staff Modify permission entry.
 
 Using `icacls` gave me another way to verify the configuration instead of relying only on the graphical interface.
 
