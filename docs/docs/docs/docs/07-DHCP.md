@@ -94,8 +94,11 @@ This provides an important security control because it helps prevent unauthorise
 For example, an unauthorised DHCP server could potentially provide clients with the wrong gateway or DNS server, causing network connectivity or domain-resolution problems.
 
 After the authorisation completed successfully, I closed the wizard.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/0314fe42-2b3d-44b9-85d5-d7ff0f4d10d6" />
+
+
+
 
 # Step 2 Creating the DHCP Scope
 
@@ -150,6 +153,10 @@ These addresses could commonly be used for routers, servers, or other infrastruc
 However, I did **not** create an exclusion range because my static devices were already using addresses outside the DHCP range.
 
 I therefore left the exclusion list unchanged and continued.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/15ef3e2c-4ee0-4821-8600-ea98daf8fdc8" />
+
+
+
 
 ### Lease Duration
 
@@ -194,6 +201,10 @@ I confirmed the domain information and verified that the DNS server pointed to:
 This is the IP address of `server01`, which was also providing DNS services.
 
 Using the domain controller as the DNS server was important because domain-joined clients need to be able to resolve internal Active Directory resources.
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/85623357-8dc0-4f87-9fc3-195b46ead3c5" />
+
+
+
 
 ### WINS
 
@@ -212,8 +223,12 @@ Activate this scope now
 I completed the wizard by clicking **Finish**.
 
 At this point, the DHCP server was fully configured and ready to begin assigning IP addresses to client devices.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/261552eb-3fee-49df-900b-8d13f4f27148" />
+
+
+
+
 
 # Step 3 Verifying DHCP Functionality
 
@@ -270,8 +285,11 @@ I also confirmed:
 - The client received its network configuration through DHCP.
 
 This confirmed that DHCP was functioning correctly.
-
 ---
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/129b4fff-8efb-4de0-8031-e759aab3a4ba" />
+
+
+
 
 # Monitoring DHCP Leases
 
@@ -288,6 +306,10 @@ For this lab, the configured pool was:
 ```text
 192.168.1.5 – 192.168.1.99
 ```
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/2050df9b-2e48-4f05-9e96-ff1bebf06dc6" />
+
+
+
 
 ### Address Leases
 
@@ -438,6 +460,10 @@ was provided as the DNS server.
 ### 8. DHCP Manager
 
 Verified the DHCP scope, address pool, leases, and reservation sections through DHCP Manager.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/66e28b91-c4b6-484f-9c10-fcba6c78e32b" />
+
+
+
 
 ---
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8955ce45-298d-4487-a1bd-04531ad93903" />
