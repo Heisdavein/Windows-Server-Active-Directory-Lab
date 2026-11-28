@@ -210,11 +210,6 @@ assets/
 
 ---
 
-# Architecture
-
-> 📌 Architecture diagram coming soon.
-
----
 
 # Screenshots
 
@@ -278,12 +273,4 @@ Future enhancements include:
 
 ---
 
-# About Me
 
-I'm an aspiring Systems Administrator and IT Support professional with a strong interest in Windows infrastructure, Microsoft technologies, enterprise networking, and cybersecurity.
-
-I built this home lab to gain practical, hands-on experience beyond theory and to document my learning in a way that reflects real-world IT administration.
-
----
-
-⭐ If you found this project useful, feel free to star the repository.
